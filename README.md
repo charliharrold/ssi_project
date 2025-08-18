@@ -9,9 +9,14 @@ This project was originally done as an assignment for CSC 360: Operating Systems
 # Ideas
 
 The next steps in this project:
-  -> store command history
-	-> allow for cd into files with spaces (like 'csc 360')
-	-> allow pipe and arrows for redirection
-	-> add auto completion
-  -> kill, pause, resume background processes
+  
+   -> store command history
+   
+   -> allow for cd into files with spaces (like 'csc 360')
+   
+   -> allow pipe and arrows for redirection
+   
+   -> add auto completion
+   
+   -> kill, pause, resume background processes
 
